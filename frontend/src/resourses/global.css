@@ -1,0 +1,100 @@
+/* global.css - Utilitaires de base uniquement */
+
+.d-flex {
+  display: flex;
+}
+
+.justify-content-between {
+  justify-content: space-between;
+}
+
+.justify-content-center {
+  justify-content: center;
+}
+
+.align-items-center {
+  align-items: center;
+}
+
+.align-items-end {
+  align-items: flex-end;
+}
+
+.flex-column {
+  flex-direction: column;
+}
+
+.gap-2 {
+  gap: 8px;
+}
+
+.gap-3 {
+  gap: 16px;
+}
+
+.p-2 {
+  padding: 8px;
+}
+
+.mt-2 {
+  margin-top: 8px;
+}
+
+.mt-3 {
+  margin-top: 16px;
+}
+
+.text-sm {
+  font-size: 13px !important;
+}
+
+.text-md {
+  font-size: 15px !important;
+}
+
+.text-lg {
+  font-size: 18px !important;
+}
+
+.text-xl {
+  font-size: 22px !important;
+}
+
+.text-2xl {
+  font-size: 28px !important;
+}
+
+.primary-text {
+  color: var(--primary) !important;
+}
+
+.secondary-text {
+  color: var(--secondary) !important;
+}
+
+.underline {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.primary-btn {
+  background-color: var(--primary) !important;
+  color: white !important;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  height: 40px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.primary-btn:hover {
+  background-color: #059669 !important;
+  transform: translateY(-1px);
+}
+
+.disabled-btn {
+  opacity: 0.5;
+  cursor: not-allowed !important;
+}
