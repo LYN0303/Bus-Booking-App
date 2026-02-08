@@ -26,8 +26,8 @@ Elle comprend un **backend Express HTTPS** et un **frontend React/Vite HTTPS**, 
 
 ### Cloner le projet
 ```bash
-git clone https://gitlab.com/imene-bak-group/Imene-Bak-project.git
-cd Imene-Bak-project
+git clone https://github.com/LYN0303/Bus-Booking-App.git
+cd Bus-Booking-App
 ```
 
 ## Usage
@@ -62,7 +62,7 @@ Already a pro? Just edit this README.md and make it your own. Want to make it ea
 
 ```
 cd existing_repo
-git remote add origin https://gitlab.com/imene-bak-group/Imene-Bak-project.git
+git remote add origin https://github.com/LYN0303/Bus-Booking-App.git
 git branch -M main
 git push -uf origin main
 ```
