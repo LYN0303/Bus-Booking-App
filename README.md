@@ -21,7 +21,7 @@ Elle comprend un **backend Express HTTPS** et un **frontend React/Vite HTTPS**, 
 ### Prérequis
 - Node.js v22+  
 - npm ou yarn  
-- MongoDB (local ou Atlas)  
+- MongoDB (local et Atlas)  
 - OpenSSL pour générer les certificats HTTPS
 
 ### Cloner le projet
